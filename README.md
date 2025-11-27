@@ -1,0 +1,2 @@
+# SnazzyShop
+A shopping platform
